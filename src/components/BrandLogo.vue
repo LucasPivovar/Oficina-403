@@ -21,27 +21,28 @@ defineProps({
       role="img"
       aria-label="Oficina 043 - Excelência em cada detalhe"
     >
-      <!-- Silhueta esportiva fiel à logo da Oficina 043 (spoiler esquerdo, teto cupê, vidro, retrovisor e capô à direita) -->
+      <!-- Silhueta esportiva do carro fiel à arte oficial da Oficina 043 (spoiler à esquerda, teto fastback, retrovisor e capô à direita) -->
       <path
-        d="M22 46 C17 37, 17 29, 24 23 L78 14 L88 9 L72 9 L96 13 C118 4, 154 2, 186 4 C212 6, 229 12, 244 21 L254 15 L251 22 C284 23, 312 31, 330 46 C310 34, 282 28, 244 27 C231 27, 222 23, 211 16 C188 9, 152 8, 120 14 C101 17, 90 20, 74 22 L28 28 C23 32, 22 39, 22 46 Z"
+        d="M16 52 C10 38, 12 27, 20 22 L76 12 L89 7 L73 7 L64 11 C88 6, 126 2, 166 2 C202 2, 228 9, 250 18 L256 14 L261 15 L254 20 C286 21, 314 29, 330 45 C308 32, 278 24, 240 23 L228 19 C205 10, 179 7, 152 7 C124 7, 98 11, 78 17 L24 26 C17 31, 15 41, 16 52 Z"
         fill="#C9A23F"
       />
-      <!-- Friso interno da janela lateral -->
+      <!-- Detalhe interno da linha de janela -->
       <path
-        d="M126 16 C148 11, 172 11, 190 19 L232 21 C215 24, 190 23, 168 21 L156 14 C146 14, 136 15, 126 16 Z"
+        d="M116 15 C140 9, 168 8, 192 15 L220 20 L148 20 C138 16, 128 15, 116 15 Z"
         fill="#C9A23F"
+        opacity="0.9"
       />
 
-      <!-- Texto OFICINA largo e espaçado -->
+      <!-- Texto OFICINA espaçado e largo (estilo geométrico da logo oficial) -->
       <text
         x="170"
         y="40"
         text-anchor="middle"
         fill="#E6EAF0"
         font-family="'Outfit', sans-serif"
-        font-size="15"
+        font-size="13.5"
         font-weight="600"
-        letter-spacing="17"
+        letter-spacing="14"
       >
         OFICINA
       </text>
@@ -69,8 +70,8 @@ defineProps({
         fill="#E6EAF0"
       />
 
-      <!-- Linha fina horizontal dourada -->
-      <rect x="24" y="114" width="292" height="1.5" rx="1" fill="#C9A23F" opacity="0.75" />
+      <!-- Linha fina dourada inferior -->
+      <rect x="34" y="114" width="272" height="1.5" rx="1" fill="#C9A23F" opacity="0.75" />
     </svg>
 
     <span v-if="showSlogan" class="brand-logo__slogan">
@@ -93,15 +94,15 @@ defineProps({
 }
 
 .brand-logo--compact .brand-logo__svg {
-  width: 128px;
+  width: 124px;
 }
 
 .brand-logo__slogan {
   margin-top: 6px;
   font-family: var(--font-display);
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   font-weight: 600;
-  letter-spacing: 0.25em;
+  letter-spacing: 0.24em;
   color: var(--gold);
   text-transform: uppercase;
 }
