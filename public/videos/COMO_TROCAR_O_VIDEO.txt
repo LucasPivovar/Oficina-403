@@ -1,0 +1,7 @@
+Para usar um vídeo real gravado dentro da Oficina 043 no fundo da tela inicial (Hero):
+
+1. Salve o vídeo em formato MP4 (preferencialmente 1920x1080, leve, entre 5 e 15 MB) nesta pasta com o nome:
+   hero-oficina043.mp4
+
+2. O site detectará o arquivo automaticamente e dará prioridade a ele!
+   Enquanto esse arquivo não existir aqui, o site reproduz automaticamente o vídeo automotivo de demonstração em alta definição.
